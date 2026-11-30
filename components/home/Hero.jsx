@@ -25,8 +25,10 @@ export const Hero = () => {
                 <ScrollReveal animation="fade" duration={700}>
                     <div className="max-w-xl text-white">
 
-                        <h1 className="font-poppins text-2xl font-extrabold leading-tight sm:text-4xl md:text-5xl lg:text-[48px]">
-                            Prince Defence Academy
+                        <h1 className="font-poppins font-extrabold leading-tight">
+                            <span className="block whitespace-nowrap text-[clamp(1.25rem,6vw,2.35rem)] lg:text-[clamp(2rem,3.1vw,2.75rem)]">
+                                Prince Defence Academy
+                            </span>
 
                             <span className="mt-2 block text-xl font-bold text-(--gold) sm:text-3xl lg:text-[28px]">
                                 Build Your Career In Armed Forces

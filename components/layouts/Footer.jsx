@@ -266,9 +266,21 @@ export default function Footer() {
                         </div>
                     </div>
                 </div>
+            </div>
 
-                {/* Bottom Footer */}
-                <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 py-6 text-center sm:flex-row sm:text-left">
+            {/* Watermark Brand Text (Full Width Section) */}
+            <div
+                aria-hidden="true"
+                className="pointer-events-none select-none w-full overflow-hidden border-t border-white/10 py-6 text-center sm:py-8"
+            >
+                <p className="mx-auto w-full text-[18vw] font-black uppercase leading-[0.85] tracking-[0.08em] text-white/[0.07] sm:text-[15vw] lg:text-[11rem] xl:text-[13.5rem]">
+                    PRINCE
+                </p>
+            </div>
+
+            {/* Bottom Footer (Full Width Border & Bar) */}
+            <div className="w-full border-t border-white/10 bg-black/20">
+                <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 py-5 text-center sm:flex-row sm:px-8 sm:text-left lg:px-10">
 
                     <p className="text-xs leading-5 text-white/50 sm:text-sm">
                         Copyright © 2012 - {new Date().getFullYear()} All Rights Reserved  <Link href="/" className="hover:text-(--gold)">
